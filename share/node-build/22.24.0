@@ -1,0 +1,12 @@
+before_install_package() {
+  build_package_warn_lts_maintenance "$1"
+}
+
+
+echo "This package only contains compiled binaries."
+echo "If no binary matches your platform, source compilation will not be attempted."
+
+binary linux-arm64 "https://ei-nodejs.s3.ap-northeast-1.amazonaws.com/v22.24.0/node-v22.24.0-linux-arm64.tar.gz#4ebd9fe1a449a4505eab74c1f359f96a12b182013d0d4055ef04d3011a134053"
+binary linux-x64 "https://ei-nodejs.s3.ap-northeast-1.amazonaws.com/v22.24.0/node-v22.24.0-linux-x64.tar.gz#9e1df61fa8bfd4d6d0decc7a173d6ef32956d577da70f7e588990f6f0f610e33"
+
+install_package "v22.24.0" "https://ei-nodejs.s3.ap-northeast-1.amazonaws.com/v22.24.0/undefined.tar.gz#"
